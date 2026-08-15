@@ -1,3 +1,5 @@
+
+
 # Package Dependency Checker for Golang
 
 > :construction: This repository is currently WIP 
@@ -68,7 +70,7 @@ for this case. The same counts if a Service layer package uses a Controller laye
 ## Installation
 
 ```
-go get -u gopkg.in/BinaryHexer/go-deptrac.v1
+go get -u github.com/BinaryHexer/go-deptrac
 ```
 
 go-deptrac was only tested on Linux and should also work on OS X. Probably it doesn't work well on Windows.
